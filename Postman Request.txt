@@ -1,0 +1,38 @@
+
+***Insert***
+
+{ "Request":"Insert",
+  "Record": {"admin_id" :"8",
+             "admin_name" : "James", 
+             "admin_email" : "Jojo@gmail.com", 
+             "admin_password" : "adfadfdf" 
+             }
+  }
+
+
+----------------------------------------------------------
+
+
+***Update***
+
+{ "Request":"Update",
+  "Record": {"admin_id" :"8",
+             "admin_name" : "James Bone", 
+             "admin_email" : "Jojo@gmail.com", 
+             "admin_password" : "adfadfdf" 
+             }
+  }
+
+---------------------------------------------------------
+
+***Search***
+{ "Request":"Search",
+  "Record": {"admin_id" :"1" }
+}
+
+--------------------------------------------------------
+
+***Delete***
+{ "Request":"Delete",
+  "Record": {"admin_id" :"1" }
+}
